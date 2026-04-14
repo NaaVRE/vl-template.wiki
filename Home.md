@@ -1,6 +1,6 @@
 This repo contains the public content of a virtual lab in NaaVRE.
 You can choose whether to make this repo public or private when starting the development of your virtual lab.
-Once you want to share the content of this repo with the users of your virtual lab, we recommend making this repo public.
+Once you want to share the content of this repo with the users of your virtual lab, we recommend to make sure this repo is public.
 Anyone logging in to the virtual lab will have all the content of this repo available in `/home/jovyan/Virtual labs/[dirname of the virtual lab]/Git public`.
 
 ### File structure
